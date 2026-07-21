@@ -97,7 +97,7 @@ export default function Hero() {
         <div className="max-w-3xl">
           <span className="inline-flex items-center gap-2 rounded-full border border-gold-400/30 bg-gold-400/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-gold-300 animate-fade-in">
             <span className="h-1.5 w-1.5 rounded-full bg-gold-400" />
-            Crafted Living Since 2026
+            Crafted Living Since 2025
           </span>
 
           <h1 className="mt-6 font-display text-4xl font-bold leading-[1.08] text-white animate-fade-up sm:text-5xl lg:text-7xl">
