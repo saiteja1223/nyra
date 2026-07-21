@@ -119,10 +119,10 @@ export const testimonials = [
 ]
 
 export const stats = [
-  { label: 'Years of Excellence', value: 24, suffix: '+' },
-  { label: 'Happy Families', value: 3800, suffix: '+' },
-  { label: 'Properties Delivered', value: 47, suffix: '' },
-  { label: 'Awards Won', value: 18, suffix: '' },
+  { label: 'Years of Excellence', value: 2, suffix: '+' },
+  { label: 'Happy Families', value: 100, suffix: '+' },
+  { label: 'Properties Delivered', value: 17, suffix: '' },
+  { label: 'Awards Won', value: 3, suffix: '' },
 ]
 
 export const propertyTypes = [

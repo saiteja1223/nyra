@@ -31,15 +31,14 @@ export default function About() {
           {/* Left: story */}
           <div>
             <span className="text-xs font-semibold uppercase tracking-[0.3em] text-gold-400">About NYRA Homes</span>
-            <h2 className="mt-4 font-display text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
+            <h3 className="mt-4 font-display text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
               Building more than homes — <span className="text-gold-gradient">building legacies.</span>
-            </h2>
+            </h3>
             <p className="mt-6 text-base leading-relaxed text-slate-300 sm:text-lg">
-              For over two decades, NYRA Homes has shaped skylines and neighborhoods with a singular obsession: creating spaces worthy of the lives lived within them. We believe a home is not measured in square feet, but in the moments it holds.
+             At NYRA Homes, we believe a home is more than just a place to live—it's where memories are created and dreams come to life. We specialize in developing premium gated villa communities that offer exceptional design, modern amenities, and peaceful surroundings.
             </p>
             <p className="mt-4 text-base leading-relaxed text-slate-400">
-              Every project begins with the land and the light, and ends with a residence that feels inevitable — as though it could only ever have been built exactly this way, in exactly this place.
-            </p>
+              Our commitment to quality construction, transparent dealings, and customer satisfaction has made us a trusted name in the real estate industry. Every project is carefully planned to provide a perfect balance of luxury, convenience, and long-term value.</p>
 
             <div className="mt-10 grid grid-cols-2 gap-5 sm:gap-6">
               {pillars.map((p) => (
@@ -62,12 +61,12 @@ export default function About() {
                   className="aspect-[3/4] w-full rounded-2xl object-cover shadow-xl transition-transform duration-500 hover:scale-[1.03]"
                   loading="lazy"
                 />
-                <img
+                {/* <img
                   src="https://images.unsplash.com/photo-1600566942657-d6075f7e8d0f?auto=format&fit=crop&w=800&q=80"
                   alt="Modern facade"
                   className="aspect-square w-full rounded-2xl object-cover shadow-xl transition-transform duration-500 hover:scale-[1.03]"
                   loading="lazy"
-                />
+                /> */}
               </div>
               <div className="space-y-4 sm:space-y-5 pt-10 sm:pt-14">
                 <img
@@ -85,10 +84,10 @@ export default function About() {
               </div>
             </div>
             {/* Floating accent */}
-            <div className="absolute -left-4 top-1/2 hidden -translate-y-1/2 rounded-2xl border border-gold-400/30 bg-slate-900/90 px-6 py-5 shadow-2xl backdrop-blur-md lg:block">
+            {/* <div className="absolute -left-4 top-1/2 hidden -translate-y-1/2 rounded-2xl border border-gold-400/30 bg-slate-900/90 px-6 py-5 shadow-2xl backdrop-blur-md lg:block">
               <div className="font-display text-3xl font-bold text-gold-gradient">24+</div>
               <div className="mt-1 text-xs font-medium uppercase tracking-wider text-slate-300">Years of<br />Excellence</div>
-            </div>
+            </div> */}
           </div>
         </div>
 
