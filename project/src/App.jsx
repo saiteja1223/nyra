@@ -44,7 +44,7 @@ function Home() {
         <About />
         <Testimonials />
         <OngoingProjects />
-        <CompletedProjects /> 
+        {/* <CompletedProjects />  */}
         
         <Contact />
       </main>
