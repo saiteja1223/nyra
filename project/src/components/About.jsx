@@ -61,12 +61,12 @@ export default function About() {
                   className="aspect-[3/4] w-full rounded-2xl object-cover shadow-xl transition-transform duration-500 hover:scale-[1.03]"
                   loading="lazy"
                 />
-                {/* <img
-                  src="https://images.unsplash.com/photo-1600566942657-d6075f7e8d0f?auto=format&fit=crop&w=800&q=80"
+                <img
+                  src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1200&q=80"
                   alt="Modern facade"
                   className="aspect-square w-full rounded-2xl object-cover shadow-xl transition-transform duration-500 hover:scale-[1.03]"
                   loading="lazy"
-                /> */}
+                />
               </div>
               <div className="space-y-4 sm:space-y-5 pt-10 sm:pt-14">
                 <img

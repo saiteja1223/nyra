@@ -28,8 +28,10 @@ import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
+import OngoingProjects from './components/OngoingProjects'
+import CompletedProjects from './components/CompletedProjects'
 import Contact from "./components/Contact";
-
+import Testimonials from './components/Testimonials'
 import Adminlogin from "../src/pages/Adminlogin";
 
 function Home() {
@@ -40,6 +42,10 @@ function Home() {
       <main>
         <Hero />
         <About />
+        <Testimonials />
+        <OngoingProjects />
+        <CompletedProjects /> 
+        
         <Contact />
       </main>
     </>

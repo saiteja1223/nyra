@@ -143,8 +143,8 @@ export const propertyStatuses = ['Ready to Move', 'Under Construction', 'New Lau
 export const navLinks = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
-  { label: 'Ongoing', href: '#ongoing' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'Testimonials', href: '#testimonials' },
+  { label: 'Vision & Mission', href: '#testimonials' },
+  { label: 'Ongoing Projects', href: '#ongoing' },
+  { label: 'Completed Projects', href: '#projects' },
   { label: 'Contact', href: '#contact' },
 ]
