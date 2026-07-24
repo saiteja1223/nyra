@@ -22,13 +22,13 @@ function Details(){
         {/* Images */}
         <div className="grid gap-4 p-6 md:grid-cols-2">
           <img
-            src="../../public/images/1img1.jpeg"
+            src="/images/1img1.jpeg"
             alt="Project"
             className="h-72 w-full rounded-2xl object-cover"
           />
 
           <img
-            src="../../public/images/1img2.jpeg"
+            src="/images/1img2.jpeg"
             alt="Project"
             className="h-72 w-full rounded-2xl object-cover"
           />

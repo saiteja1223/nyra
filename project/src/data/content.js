@@ -3,7 +3,7 @@ export const ongoingProjects = [
     id: 'o1',
     title: 'Nyra One',
     location: 'Hyderabad',
-    image: '.././public/images/mainimg1.jpeg',
+    image: '/images/mainimg1.jpeg',
     progress: 72,
     tag: 'Premium Villas',
     units: '3 & 4 BHK Residences',
