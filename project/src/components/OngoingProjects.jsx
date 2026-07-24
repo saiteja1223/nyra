@@ -1,9 +1,20 @@
-import { MapPin, ArrowRight, Ruler, LayoutGrid } from 'lucide-react'
+import { MapPin, ArrowRight, Ruler, LayoutGrid , X } from 'lucide-react'
 import { ongoingProjects } from '../data/content'
 import { useReveal } from '../hooks/useReveal'
+import { useState } from "react";
+import { Link, useNavigate} from "react-router-dom";
+
+
 
 function ProjectCard({ project, index }) {
   const { ref, visible } = useReveal()
+  const [showModal, setShowModal] = useState(false);
+    const navigate = useNavigate(); 
+  function  handelDetailsRoute(){
+    console.log("clicked")
+    navigate('/details')
+
+  }
   return (
     <article
       ref={ref}
@@ -50,12 +61,17 @@ function ProjectCard({ project, index }) {
           </div>
         </div>
 
-        <button className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:border-gold-400/40 hover:bg-gold-400/10 hover:text-gold-300 group-hover:border-gold-400/30">
+        <button  onClick={handelDetailsRoute}  className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:border-gold-400/40 hover:bg-gold-400/10 hover:text-gold-300 group-hover:border-gold-400/30">
           View Details
           <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
         </button>
       </div>
+      <>
+  
+</>
     </article>
+    
+  
   )
 }
 
@@ -77,7 +93,9 @@ export default function OngoingProjects() {
         <div className="mt-14 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
           {ongoingProjects.map((p, i) => (
             <ProjectCard key={p.id} project={p} index={i} />
+            
           ))}
+       
         </div>
       </div>
     </section>

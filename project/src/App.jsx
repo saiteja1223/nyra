@@ -33,6 +33,7 @@ import CompletedProjects from './components/CompletedProjects'
 import Contact from "./components/Contact";
 import Testimonials from './components/Testimonials'
 import Adminlogin from "../src/pages/Adminlogin";
+import Details from "./components/Details";
 
 function Home() {
   return (
@@ -58,6 +59,8 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/admin" element={<Adminlogin />} />
+        <Route path="/details" element={<Details/>} />
+        <Route path="*" element={<h1>404</h1>} />
       </Routes>
     </div>
   );
