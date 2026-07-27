@@ -20,7 +20,7 @@
     font-family: 'Playfair Display', Georgia, serif;
   }
   .glass {
-    background: rgba(15, 23, 42, 0.55);
+    background: rgba(12, 2, 62, 0.55);
     backdrop-filter: blur(16px) saturate(160%);
     -webkit-backdrop-filter: blur(16px) saturate(160%);
     border: 1px solid rgba(255, 255, 255, 0.08);
@@ -46,7 +46,7 @@
   width: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #0b1220;
+  background: #092253;
 }
 ::-webkit-scrollbar-thumb {
   background: #334155;

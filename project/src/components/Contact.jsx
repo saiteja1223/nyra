@@ -1,7 +1,8 @@
-import { useState } from 'react'
+import { useState,useRef } from 'react'
 import { Mail, Phone, MapPin, Send, CheckCircle2, Loader2, Facebook, Instagram, Linkedin, Twitter } from 'lucide-react'
 import { supabase } from '../lib/supabaseClient'
 import { useReveal } from '../hooks/useReveal'
+import emailjs from '@emailjs/browser';
 
 const contactInfo = [
   { icon: Mail, label: 'Email Us', value: 'info@nyrashomes.com', href: 'mailto:info@nyrashomes.com' },
@@ -23,6 +24,7 @@ export default function Contact() {
   const [form, setForm] = useState(initialForm)
   const [errors, setErrors] = useState({})
   const [status, setStatus] = useState('idle') // idle | loading | success | error
+   const form1 = useRef();
 
   const validate = () => {
     const e = {}
@@ -48,12 +50,27 @@ export default function Contact() {
 
     setStatus('loading')
     try {
-      const { error } = await supabase.from('contact_messages').insert({
-        name: form.name.trim(),
-        email: form.email.trim(),
-        phone: form.phone.trim() || null,
-        message: form.message.trim(),
-      })
+      // const { error } = await supabase.from('contact_messages').insert({
+      //   name: form.name.trim(),
+      //   email: form.email.trim(),
+      //   phone: form.phone.trim() || null,
+      //   message: form.message.trim(),
+      // })
+       await emailjs.sendForm(
+      'service_o0ga4ij',
+      'template_wgc66ya',
+       form1.current,
+      'yCn_eaVlC0lBTNmA8'
+      ).then((result) => {
+      console.log(result.text);
+      alert("Email sent");
+      // setUserData({ name: "", email: "", messege: "" });
+      setForm(initialForm)
+    }, (error) => {
+      alert("Email not sent");
+      console.log(error.text);
+    });
+  
       if (error) throw error
       setStatus('success')
       setForm(initialForm)
@@ -132,7 +149,7 @@ export default function Contact() {
 
           {/* Right: form */}
           <div className="rounded-2xl border border-white/5 bg-white/[0.03] p-8 sm:p-10">
-            <form onSubmit={onSubmit} noValidate className="space-y-5">
+            <form onSubmit={onSubmit} ref={form1} noValidate className="space-y-5">
               <div>
                 <label htmlFor="name" className="mb-2 block text-sm font-medium text-slate-200">Full Name</label>
                 <input
