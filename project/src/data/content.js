@@ -1,6 +1,6 @@
 export const ongoingProjects = [
   {
-    id: 'o1',
+    id: '1',
     title: 'Nyra One',
     location: 'Hyderabad',
     image: '/images/mainimg1.jpeg',
@@ -9,16 +9,16 @@ export const ongoingProjects = [
     units: '3 & 4 BHK Residences',
     area: '2,960 Sft – 3,690 Sft',
    },
-  // {
-  //   id: 'o2',
-  //   title: 'The Meridian',
-  //   location: 'Whitefield, Bengaluru',
-  //   image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
-  //   progress: 45,
-  //   tag: 'Garden Living',
-  //   units: '2 & 3 BHK Garden Homes',
-  //   area: '1,420 – 2,100 sq.ft',
-  // },
+  {
+    id: '2',
+    title: 'Nyra splendid Homes',
+    location: 'Hyderabad',
+    image: '/images/mainimg2.jpeg',
+    progress: 80,
+    tag: 'Premium Living',
+    units: '2 & 3 BHK Garden Homes',
+    area: '2,765 – 3,392 sft',
+  },
   // {
   //   id: 'o3',
   //   title: 'Crestmont Villas',
@@ -59,6 +59,23 @@ export const ongoingProjects = [
   //   units: '2 & 3 BHK Green Homes',
   //   area: '1,260 – 1,980 sq.ft',
   // },
+]
+export const projectsDetails = [
+  {
+    id: '1',
+    images:['/images/1img1.jpeg','/images/1img2.jpeg'],
+    heading:'',
+    bulletpoints:["Total Project Area: 17 Acres"," Facing Options: East & West Facing Villas","Built-up Area: 2,960 Sft – 3,690 Sft","Total Villas: 220 Premium Units"," Plot Sizes: 180 Sq. Yards & 200 Sq. Yards"," Grand Clubhouse: 30,000 Sft of Lifestyle Amenities"," Approvals: HMDA & RERA Approved"],
+     paragraph:""
+  },
+  {
+     id: '2',
+    images:['/images/2img1.png'],
+    heading:'',
+    bulletpoints:["56-acre HMDA-approved gated luxury villa community"," 400+ premium triplex villas with East & West facing options","Strategically located next to the Outer Ring Road (ORR)"], 
+    paragraph:"This thoughtfully planned villa community combines contemporary architecture with functional living spaces to create an elegant and comfortable lifestyle. Every villa is designed with spacious living and dining areas, abundant natural light, and private sit-outs that seamlessly connect indoor and outdoor spaces. The project features premium infrastructure, landscaped gardens, avenue plantations, and modern recreational facilities, making it an ideal destination for families seeking a peaceful, secure, and luxurious living experience. With plot sizes ranging from 165 to 339 sq. yds, 24-hour water supply, power backup for common areas, and premium community amenities, the project offers the perfect balance of comfort, convenience, and sophistication."
+
+  }
 ]
 
 export const completedCategories = ['All', 'Residential', 'Villas', 'Penthouses', 'Commercial']

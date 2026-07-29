@@ -10,9 +10,10 @@ function ProjectCard({ project, index }) {
   const { ref, visible } = useReveal()
   const [showModal, setShowModal] = useState(false);
     const navigate = useNavigate(); 
-  function  handelDetailsRoute(){
+  function  handelDetailsRoute(id){
+    console.log(id,"event")
     console.log("clicked")
-    navigate('/details')
+    navigate(`/details/${id}`)
 
   }
   return (
@@ -61,7 +62,7 @@ function ProjectCard({ project, index }) {
           </div>
         </div>
 
-        <button  onClick={handelDetailsRoute}  className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:border-gold-400/40 hover:bg-gold-400/10 hover:text-gold-300 group-hover:border-gold-400/30">
+        <button  onClick={()=>handelDetailsRoute(project.id)}  className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:border-gold-400/40 hover:bg-gold-400/10 hover:text-gold-300 group-hover:border-gold-400/30">
           View Details
           <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
         </button>

@@ -64,22 +64,27 @@ export default function Contact() {
       ).then((result) => {
       console.log(result.text);
       alert("Email sent");
-      // setUserData({ name: "", email: "", messege: "" });
       setForm(initialForm)
+       setTimeout(() => {
+      setStatus("idle");
+    }, 5000);
     }, (error) => {
       alert("Email not sent");
       console.log(error.text);
     });
-  
-      if (error) throw error
-      setStatus('success')
-      setForm(initialForm)
-      setTimeout(() => setStatus('idle'), 6000)
     } catch (err) {
       setStatus('error')
       setTimeout(() => setStatus('idle'), 6000)
     }
-  }
+    //   if (error) throw error
+    //   setStatus('success')
+    //   setForm(initialForm)
+    //   setTimeout(() => setStatus('idle'), 6000)
+    // } catch (err) {
+    //   setStatus('error')
+    //   setTimeout(() => setStatus('idle'), 6000)
+    }
+  
 
   const fieldClass = (name) =>
     `w-full rounded-xl border bg-white/5 px-4 py-3.5 text-sm text-white placeholder:text-slate-500 transition-colors focus:outline-none focus:ring-2 ${

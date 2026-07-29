@@ -120,14 +120,15 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
-          <button
+          {/* <button
             onClick={() => handleNav('#contact')}
             className="mt-4 flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-gold-400 to-gold-600 px-6 py-3.5 text-sm font-semibold text-slate-900 shadow-lg"
           >
             <Phone className="h-4 w-4" /> Get in Touch
-          </button>
+          </button> */}
         </div>
       </div>
     </header>
+    
   )
 }

@@ -1,6 +1,12 @@
 import {react } from 'react'
 import { MapPin, ArrowLeft } from 'lucide-react'
+import { useParams } from "react-router-dom";
+import { projectsDetails } from '../data/content';
 function Details(){
+   const { id } = useParams();
+
+  const details = projectsDetails.find((detail) => detail.id === id);
+   console.log(details)
     return(
         <>
          <div
@@ -21,17 +27,15 @@ function Details(){
 
         {/* Images */}
         <div className="grid gap-4 p-6 md:grid-cols-2">
-          <img
-            src="/images/1img1.jpeg"
-            alt="Project"
-            className="h-72 w-full rounded-2xl object-cover"
-          />
-
-          <img
-            src="/images/1img2.jpeg"
-            alt="Project"
-            className="h-72 w-full rounded-2xl object-cover"
-          />
+          {details.images.map((image, index) => (
+            <img
+              key={index}
+              src={image}
+              alt="Project"
+              className="h-72 w-full rounded-2xl object-cover"
+            />
+          ))}
+          
         </div>
 
         {/* Content */}
@@ -41,42 +45,19 @@ function Details(){
           </h2>
 
           <div className="grid gap-4 md:grid-cols-2">
-            <div className="rounded-xl bg-slate-800/70 p-4">
-              ✨ <span className="font-semibold">Total Project Area:</span> 17
-              Acres
+            {details.bulletpoints.map((bullet, index) => (
+               <div className="rounded-xl bg-slate-800/70 p-4">
+              ✨ <span className="font-semibold">{bullet}</span>
             </div>
-
-            <div className="rounded-xl bg-slate-800/70 p-4">
-              ✨ <span className="font-semibold">Total Villas:</span> 220 Premium
-              Units
-            </div>
-
-            <div className="rounded-xl bg-slate-800/70 p-4">
-              ✨ <span className="font-semibold">Facing Options:</span> East &
-              West Facing Villas
-            </div>
-
-            <div className="rounded-xl bg-slate-800/70 p-4">
-              ✨ <span className="font-semibold">Plot Sizes:</span> 180 Sq.
-              Yards & 200 Sq. Yards
-            </div>
-
-            <div className="rounded-xl bg-slate-800/70 p-4">
-              ✨ <span className="font-semibold">Built-up Area:</span> 2,960 Sft
-              – 3,690 Sft
-            </div>
-
-            <div className="rounded-xl bg-slate-800/70 p-4">
-              ✨ <span className="font-semibold">Grand Clubhouse:</span> 30,000
-              Sft of Lifestyle Amenities
-            </div>
-
-            <div className="rounded-xl bg-slate-800/70 p-4 md:col-span-2">
-              ✨ <span className="font-semibold">Approvals:</span> HMDA & RERA
-              Approved
-            </div>
+              
+            ))}
+           
           </div>
+
         </div>
+          <div>
+            {details.paragraph}
+          </div>
       </div>
     </div>
   
