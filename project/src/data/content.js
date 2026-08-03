@@ -72,9 +72,17 @@ export const projectsDetails = [
      id: '2',
     images:['/images/2img1.png'],
     heading:'',
-    bulletpoints:["56-acre HMDA-approved gated luxury villa community"," 400+ premium triplex villas with East & West facing options","Strategically located next to the Outer Ring Road (ORR)"], 
-    paragraph:"This thoughtfully planned villa community combines contemporary architecture with functional living spaces to create an elegant and comfortable lifestyle. Every villa is designed with spacious living and dining areas, abundant natural light, and private sit-outs that seamlessly connect indoor and outdoor spaces. The project features premium infrastructure, landscaped gardens, avenue plantations, and modern recreational facilities, making it an ideal destination for families seeking a peaceful, secure, and luxurious living experience. With plot sizes ranging from 165 to 339 sq. yds, 24-hour water supply, power backup for common areas, and premium community amenities, the project offers the perfect balance of comfort, convenience, and sophistication."
-
+    bulletpoints:["HMDA - Approved Housing Community of Luxury Villas",
+                  "56-Acres Housing Community",
+                  "400+ Triplex Villas",
+                  "24 - hr water supply",
+                  "100, 50, 40, 33, and 30ft wide internal roads",
+                  "Parks and Play Areas",
+                  "Exclusive Clubhouse",
+                  "Jogging track",
+                  "24 - hr Security "], 
+    //paragraph:"This thoughtfully planned villa community combines contemporary architecture with functional living spaces to create an elegant and comfortable lifestyle. Every villa is designed with spacious living and dining areas, abundant natural light, and private sit-outs that seamlessly connect indoor and outdoor spaces. The project features premium infrastructure, landscaped gardens, avenue plantations, and modern recreational facilities, making it an ideal destination for families seeking a peaceful, secure, and luxurious living experience. With plot sizes ranging from 165 to 339 sq. yds, 24-hour water supply, power backup for common areas, and premium community amenities, the project offers the perfect balance of comfort, convenience, and sophistication."
+      paragraph:""
   }
 ]
 
