@@ -1,14 +1,30 @@
 import { useState } from "react";
 import { User, Lock, Eye, EyeOff, Home } from "lucide-react";
-
+import {useNavigate} from 'react-router-dom'
 export default function AdminLogin() {
   const [showPassword, setShowPassword] = useState(false);
+  const navigate = useNavigate();
+  const[userData,setUserData] = useState({
+    name:"",
+    password:""
+  })
+   const handleChange = (e) => {
+    const { name, value } = e.target;
+
+    setUserData((prev) => ({
+      ...prev,
+      [name]: value,
+    }));
+  };
 
   const handleSubmit = (e) => {
     e.preventDefault();
-
-    // TODO:
-    // Send username & password to backend API
+    if(userData.name=="admin" && userData.password=="Nyra2026"){
+     localStorage.setItem("isLoggedIn", "true");
+     navigate('/adminhome')
+       
+    }
+    console.log(userData)
   };
 
   return (
@@ -59,6 +75,9 @@ export default function AdminLogin() {
               <input
                 type="text"
                 placeholder="Enter username"
+                onChange={handleChange}
+                  value={userData.name}
+                  name='name'
                 className="w-full bg-transparent py-4 text-white placeholder:text-slate-500 focus:outline-none"
               />
             </div>
@@ -77,6 +96,9 @@ export default function AdminLogin() {
               <input
                 type={showPassword ? "text" : "password"}
                 placeholder="Enter password"
+                onChange={handleChange}
+                  value={userData.password}
+                  name='password'
                 className="w-full bg-transparent py-4 text-white placeholder:text-slate-500 focus:outline-none"
               />
 

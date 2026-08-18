@@ -1,0 +1,28 @@
+.skeleton {
+  background: linear-gradient(90deg, #eef2f7 25%, #e2e8f0 37%, #eef2f7 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+  border-radius: var(--radius-sm);
+}
+
+@keyframes shimmer {
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0 50%; }
+}
+
+.skeleton--line { height: 14px; margin-bottom: 10px; }
+.skeleton--title { height: 28px; width: 40%; margin-bottom: 20px; }
+.w40 { width: 40%; } .w50 { width: 50%; } .w60 { width: 60%; } .w70 { width: 70%; } .w80 { width: 80%; } .w90 { width: 90%; }
+
+.skeleton-page { padding: var(--space-2) 0; }
+
+.skeleton-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-sm);
+}
+.skeleton--thumb { height: 140px; margin-bottom: 16px; border-radius: var(--radius-md); }
+.skeleton--btn { height: 34px; width: 70px; border-radius: var(--radius-sm); }
+.skeleton-card__actions { display: flex; gap: 8px; margin-top: 16px; }
