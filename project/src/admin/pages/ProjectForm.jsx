@@ -13,6 +13,7 @@ import './ProjectForm.css';
 const PLOT_TYPES = ['TRIPLEX_VILLA', 'G_PLUS_1', 'GATED_COMMUNITY', 'STANDALONE_APARTMENT'];
 const BHK_TYPES = ['ONE_BHK', 'TWO_BHK', 'THREE_BHK', 'FOUR_BHK'];
 const STATUSES = ['DRAFT', 'ACTIVE', 'SOLD_OUT', 'INACTIVE'];
+const CONDITIONS = ['IS PRICE','IS LOCATION','IS OWNERCONTACT' ]
 
 const EMPTY = {
   name: '',
@@ -266,6 +267,18 @@ export default function ProjectForm() {
               </div>
             </Field>
           </div>
+          <div className="form-grid__full">
+            <Field label="Hide Properties">
+              <div className="checkbox-group">
+                {CONDITIONS.map((b) => (
+                  <label key={b} className={`checkbox-chip ${form.bhkTypes.includes(b) ? 'checked' : ''}`}>
+                    <input type="checkbox" checked={form.bhkTypes.includes(b)} onChange={() => toggleBhk(b)} />
+                    {b.replace('_', ' ')}
+                  </label>
+                ))}
+              </div>
+            </Field>
+          </div>
 
           <div className="form-grid__full">
             <Field label="Nearest Areas">
@@ -288,6 +301,7 @@ export default function ProjectForm() {
               <textarea rows={4} value={form.description} onChange={(e) => setField('description', e.target.value)} />
             </Field>
           </div>
+         
         </div>
 
         <div className="form-section__actions">

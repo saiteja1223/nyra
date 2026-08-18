@@ -91,6 +91,7 @@
   border-radius: 999px;
   cursor: pointer;
   font-size: 14px;
+  color: black;
   font-weight: 500;
   transition: border-color 0.15s, background 0.15s;
 }
