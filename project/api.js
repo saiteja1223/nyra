@@ -1,4 +1,4 @@
-const API_ORIGIN = 'http://localhost:8080';
+const API_ORIGIN = 'https://nyrabackendtest.onrender.com';
 const BASE = `${API_ORIGIN}/api/projects`;
 
 export function mediaUrl(path) {
