@@ -1,7 +1,7 @@
 export const ongoingProjects = [
   {
     id: '1',
-    title: 'Nyra One',
+    title: 'Nyra Suprabhatha',
     location: 'Hyderabad',
     image: '/images/mainimg1.jpeg',
     progress: 72,
